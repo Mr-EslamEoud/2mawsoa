@@ -4,7 +4,7 @@
   "description": "منصة مراجعة الدراسات الاجتماعية للصف الثاني الإعدادي - أ/ إسلام سعود",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "theme_color": "#0B2545",
   "background_color": "#FBF7FA",
   "icons": [
